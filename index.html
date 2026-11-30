@@ -171,12 +171,17 @@
     }
 
     /* Custom Scrollbar - Apple style subtle overlay bar */
+    * {
+      scrollbar-width: thin;
+      scrollbar-color: rgba(120, 113, 108, 0.28) transparent;
+    }
     ::-webkit-scrollbar {
       width: 5px;
       height: 5px;
     }
     ::-webkit-scrollbar-track {
       background: transparent;
+      margin: 8px 0;
     }
     ::-webkit-scrollbar-thumb {
       background: rgba(120, 113, 108, 0.28);
@@ -932,7 +937,7 @@
     <!-- Hero Bottom Live Metrics Strip -->
     <div class="relative z-20 max-w-7xl mx-auto w-full pt-4 border-t border-white/15 flex flex-wrap items-center justify-between gap-4 text-xs">
       <div class="flex items-center space-x-6 text-stoneLight font-medium">
-        <div><strong class="text-white font-serif text-sm">13</strong> Verified Bangalore Assets</div>
+        <div><strong class="text-white font-serif text-sm">12</strong> Verified Bangalore Assets</div>
         <div class="hidden sm:inline text-white/30">&bull;</div>
         <div><strong class="text-white font-serif text-sm">Direct</strong> Developer Access</div>
         <div class="hidden sm:inline text-white/30">&bull;</div>
@@ -954,7 +959,7 @@
         <h2 class="font-serif text-3xl sm:text-4xl font-bold text-obsidian tracking-tight">The Architectural Collection</h2>
       </div>
       <div class="flex items-center space-x-3 text-xs text-stone">
-        <span id="matchCounter" class="font-semibold text-obsidian font-serif text-sm">Showing 13 verified assets</span>
+        <span id="matchCounter" class="font-semibold text-obsidian font-serif text-sm">Showing 12 verified assets</span>
       </div>
     </div>
 
@@ -1186,7 +1191,7 @@
           Commercial Property Syndicate.
         </h2>
         <p class="text-xs sm:text-sm text-stoneLight mt-3 leading-relaxed">
-          Own a fractional share in a high-grade office space on Outer Ring Road, pre-leased to top multinational companies. Earn a steady monthly rental income credited directly to your bank account, along with long-term capital growth.
+          Co-own prime commercial real estate in Bengaluru's high-demand corridors, pre-leased to verified corporate brands. Earn steady monthly rental income credited directly to your bank account, backed by institutional lease contracts and capital growth.
         </p>
       </div>
 
@@ -1196,18 +1201,18 @@
         <!-- Left Column: Visual & Lease Details -->
         <div class="lg:col-span-5 space-y-5">
           <div class="relative h-64 sm:h-72 w-full overflow-hidden border border-charcoal rounded-xl">
-            <img src="public/images/properties/etv_2.jpg" 
-                 alt="Silicon Nexus" class="w-full h-full object-cover">
+            <img src="public/images/properties/bluetokai_1.jpg?v=3" 
+                 alt="REM Indiranagar 100ft High-Street Retail Galleria" class="w-full h-full object-cover">
             <div class="absolute top-3 left-3 bg-gold text-obsidian text-[9px] font-bold uppercase tracking-widest px-3 py-1 rounded-sm shadow-xs">
-              9.6% Net Annual Rental Yield
+              10.2% Net Annual Rental Yield
             </div>
             <div class="absolute bottom-3 left-3 right-3 bg-obsidian/95 p-3.5 text-xs border border-charcoal/80 rounded-lg backdrop-blur-sm">
               <div class="flex items-center justify-between text-stoneLight text-[9px] uppercase tracking-widest">
-                <span>Tenant &bull; Fortune 500 Tech Hub</span>
+                <span>Tenant &bull; High-Street Retail Flagship</span>
                 <span class="text-emerald-400 font-semibold">Active Lease</span>
               </div>
-              <span class="text-white font-bold font-serif text-sm block mt-0.5">Deloitte Digital &bull; AWS Innovation Hub</span>
-              <span class="text-[10px] text-stoneLight block mt-1">9-Year Master Lease &bull; 3-Year Hard Lock-In &bull; 15% Escalation Every 3 Years</span>
+              <span class="text-white font-bold font-serif text-sm block mt-0.5">Blue Tokai Specialty Coffee &amp; Lifestyle Brand</span>
+              <span class="text-[10px] text-stoneLight block mt-1">7-Year Commercial Lease &bull; Prime Corner Footfall &bull; 15% Escalation Every 3 Years</span>
             </div>
           </div>
 
@@ -1216,14 +1221,14 @@
             <div>
               <div class="flex items-center justify-between mb-1.5">
                 <span class="text-stoneLight text-[10px] uppercase tracking-widest font-bold">SPV Allocation Status (10 Units Total)</span>
-                <span class="text-gold font-bold font-mono text-[11px]">7 of 10 Units Committed</span>
+                <span class="text-gold font-bold font-mono text-[11px]">5 of 10 Units Committed</span>
               </div>
               <div class="w-full h-2 bg-charcoal rounded-full overflow-hidden">
-                <div class="h-full bg-gold rounded-full transition-all duration-1000" style="width: 70%;"></div>
+                <div class="h-full bg-gold rounded-full transition-all duration-1000" style="width: 50%;"></div>
               </div>
               <div class="flex items-center justify-between text-[10px] text-stoneLight mt-1.5">
                 <span>Standardized Ticket: &#8377;10,00,000 / Unit</span>
-                <span class="text-amber-400 font-medium">3 Remaining in Current Tranche</span>
+                <span class="text-amber-400 font-medium">5 Remaining in Current Tranche</span>
               </div>
             </div>
 
@@ -1249,19 +1254,19 @@
           </div>
         </div>
 
-        <!-- Right Column: Interactive Simulation & Returns Calculator -->
+        <!-- Right Column: Interactive Simulation & Returns Display -->
         <div class="lg:col-span-7 space-y-6">
           <div>
             <div class="flex items-center space-x-2">
-              <span class="text-gold text-[10px] uppercase tracking-widest font-bold">Outer Ring Road (Bellandur)</span>
+              <span class="text-gold text-[10px] uppercase tracking-widest font-bold">Indiranagar 100ft Road Corridor</span>
               <span class="text-stone text-[10px]">&bull;</span>
               <span class="text-stoneLight text-[10px] uppercase tracking-wider">Asset Valuation: &#8377;1.00 Crore</span>
             </div>
             <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white mt-1">
-              REM Silicon Nexus Tech Hub (Floor 4)
+              REM Indiranagar 100ft High-Street Retail Galleria
             </h3>
             <p class="text-xs text-stoneLight mt-2 leading-relaxed">
-              1,350 sq.ft commercial office floor divided into 10 equal ownership shares. Each share gives you 10% legal ownership of the property and 10% of the monthly rent paid by the corporate tenant.
+              800 sq.ft prime corner retail storefront pre-leased to Blue Tokai Specialty Coffee under a 7-year registered commercial lease. Divided into 10 equal legal shares giving direct ownership and monthly rental payouts.
             </p>
           </div>
 
@@ -1288,16 +1293,16 @@
               <div>
                 <span class="text-[9px] uppercase tracking-wider text-stoneLight block">Ownership Share</span>
                 <span id="calcEquityStake" class="font-serif text-lg sm:text-xl font-bold text-white block mt-1">10.0%</span>
-                <span class="text-[9px] text-stoneLight">Of Floor 4 Property</span>
+                <span class="text-[9px] text-stoneLight">Of Retail Galleria</span>
               </div>
               <div>
                 <span class="text-[9px] uppercase tracking-wider text-stoneLight block">Monthly Rent Payout</span>
-                <span id="calcMonthlyPayout" class="font-serif text-lg sm:text-xl font-bold text-emerald-400 block mt-1">&#8377;8,000 / mo</span>
+                <span id="calcMonthlyPayout" class="font-serif text-lg sm:text-xl font-bold text-emerald-400 block mt-1">&#8377;8,500 / mo</span>
                 <span class="text-[9px] text-stoneLight">Credited on the 5th</span>
               </div>
               <div>
                 <span class="text-[9px] uppercase tracking-wider text-stoneLight block">4-Year Exit Value</span>
-                <span id="calcExitPayout" class="font-serif text-lg sm:text-xl font-bold text-gold block mt-1">&#8377;14,50,000</span>
+                <span id="calcExitPayout" class="font-serif text-lg sm:text-xl font-bold text-gold block mt-1">&#8377;14,80,000</span>
                 <span class="text-[9px] text-stoneLight">Expected Sale Value</span>
               </div>
             </div>
@@ -1313,7 +1318,7 @@
             <button onclick="openSyndicateDossierModal()" class="btn-era-gold w-full sm:w-auto px-7 py-3.5 bg-gold text-obsidian text-xs font-bold uppercase tracking-wider border border-gold text-center rounded-lg shadow-sm">
               Read How Co-Ownership Works
             </button>
-            <button onclick="openInvestModal('rem-prop-invest-01')" class="btn-era w-full sm:w-auto px-6 py-3.5 border border-white/20 bg-white/10 hover:bg-white text-white hover:text-obsidian text-xs font-bold uppercase tracking-wider text-center transition-all duration-300 rounded-lg shadow-sm flex items-center justify-center space-x-2">
+            <button onclick="openInvestModal('rem-prop-invest-02')" class="btn-era w-full sm:w-auto px-6 py-3.5 border border-white/30 bg-white/15 hover:bg-white text-white hover:text-obsidian text-xs font-bold uppercase tracking-wider text-center transition-all duration-300 rounded-lg shadow-sm flex items-center justify-center space-x-2">
               <span>Contact Owner / Advisory Desk</span>
             </button>
           </div>
@@ -1972,7 +1977,7 @@
 
       <!-- Direct Contact Options -->
       <div class="mt-6 space-y-3">
-        <a href="https://wa.me/918746852366?text=Hello%20REM%20Residences,%20I%20am%20interested%20in%20the%20commercial%20co-ownership%20shares%20for%20Silicon%20Nexus%20Floor%204.%20Could%20we%20discuss%20the%20details?" 
+        <a href="https://wa.me/918746852366?text=Hello%20REM%20Residences,%20I%20am%20interested%20in%20the%20commercial%20co-ownership%20shares%20for%20REM%20Indiranagar%20Retail%20Galleria.%20Could%20we%20discuss%20the%20details?" 
            target="_blank" class="w-full py-3 bg-emerald-700 text-white text-xs font-bold uppercase tracking-wider flex items-center justify-center space-x-2 hover:bg-emerald-800 transition-colors rounded-lg shadow-sm">
           <span>Chat on WhatsApp</span>
         </a>
@@ -2016,21 +2021,21 @@
         <!-- Step 1: The Basic Concept -->
         <div class="p-4 bg-limestone/70 border border-borderSubtle/80 rounded-xl space-y-2">
           <div class="flex items-center space-x-2 text-obsidian font-bold text-sm font-serif">
-            <span class="w-6 h-6 rounded-full bg-gold/20 text-gold flex items-center justify-center text-xs">1</span>
+            <span class="w-6 h-6 rounded-full bg-gold/20 text-gold flex items-center justify-center text-xs font-bold">1</span>
             <span>What Is It in Simple Words?</span>
           </div>
           <p>
-            Commercial real estate (such as pre-leased office floors, corporate workspaces, and retail storefronts) generates steady rental income &mdash; typically around 8% to 10% per year &mdash; from long-term corporate tenants. However, purchasing an entire commercial asset requires a large capital outlay (often &#8377;1 Crore to &#8377;20+ Crores), making it difficult for an individual buyer to acquire alone.
+            Commercial real estate (such as pre-leased retail storefronts, corporate workspaces, and commercial floors) generates steady rental income &mdash; typically around 8% to 10% per year &mdash; from long-term verified business tenants. However, purchasing an entire commercial property requires a substantial capital outlay (often &#8377;1 Crore to &#8377;20+ Crores), making it difficult for an individual buyer to acquire alone.
           </p>
           <p>
-            Co-ownership solves this by dividing the asset into <b>10 equal legal shares</b> (e.g., &#8377;10 Lakhs each for a &#8377;1 Crore property). 10 co-owners purchase 1 share each, allowing everyone to hold fractional legal ownership and receive their proportional share of the monthly rental income.
+            Co-ownership solves this by dividing the property into <b>10 equal legal shares</b> (e.g., &#8377;10 Lakhs each for a &#8377;1 Crore asset). 10 co-owners purchase 1 share each, allowing everyone to hold fractional legal ownership and receive their proportional share of the monthly rental income.
           </p>
         </div>
 
         <!-- Step 2: How Ownership & Registration Work -->
         <div class="p-4 bg-white border border-stone-200 rounded-xl space-y-2">
           <div class="flex items-center space-x-2 text-obsidian font-bold text-sm font-serif">
-            <span class="w-6 h-6 rounded-full bg-black text-white flex items-center justify-center text-xs">2</span>
+            <span class="w-6 h-6 rounded-full bg-black text-white flex items-center justify-center text-xs font-bold">2</span>
             <span>How Is Your Legal Ownership Protected?</span>
           </div>
           <p>
@@ -2046,15 +2051,15 @@
         <!-- Step 3: Monthly Rental Income -->
         <div class="p-4 bg-white border border-stone-200 rounded-xl space-y-2">
           <div class="flex items-center space-x-2 text-obsidian font-bold text-sm font-serif">
-            <span class="w-6 h-6 rounded-full bg-black text-white flex items-center justify-center text-xs">3</span>
+            <span class="w-6 h-6 rounded-full bg-black text-white flex items-center justify-center text-xs font-bold">3</span>
             <span>How Do You Receive Rent Every Month?</span>
           </div>
           <p>
-            The corporate tenant (e.g., Deloitte / AWS tech workspace) signs a multi-year corporate lease agreement (typically 9 years with a rent increase every 3 years).
+            The verified tenant (e.g., Blue Tokai Specialty Coffee or corporate tech offices) operates under a multi-year commercial lease agreement with contracted periodic rent increases.
           </p>
           <ul class="space-y-1.5 pl-3 list-disc text-stone">
             <li>The tenant pays the total rent into a dedicated bank escrow account every month.</li>
-            <li>Your 10% share (&#8377;8,000 per month for a &#8377;10L unit) is transferred straight to your bank account on the 5th of every month.</li>
+            <li>Your 10% share (&#8377;8,500 per month for a &#8377;10L unit) is transferred straight to your bank account on the 5th of every month.</li>
             <li>Property taxes, basic maintenance, and management are handled centrally, so co-owners don't have to chase tenants.</li>
           </ul>
         </div>
@@ -2062,7 +2067,7 @@
         <!-- Step 4: Selling or Exiting -->
         <div class="p-4 bg-white border border-stone-200 rounded-xl space-y-2">
           <div class="flex items-center space-x-2 text-obsidian font-bold text-sm font-serif">
-            <span class="w-6 h-6 rounded-full bg-black text-white flex items-center justify-center text-xs">4</span>
+            <span class="w-6 h-6 rounded-full bg-black text-white flex items-center justify-center text-xs font-bold">4</span>
             <span>How Do You Exit or Sell Your Share?</span>
           </div>
           <p>
@@ -2070,7 +2075,7 @@
           </p>
           <ul class="space-y-1.5 pl-3 list-disc text-stone">
             <li><b>Individual Sale:</b> You can sell your 1 share to any other interested buyer or give existing co-owners the first right to buy your share.</li>
-            <li><b>Collective Asset Sale:</b> After 4 years, if the property appreciates in value (projected from &#8377;1.00 Cr to &#8377;1.45 Cr), the whole asset can be sold to a larger institutional fund, and the entire sale amount is distributed to all 10 owners.</li>
+            <li><b>Collective Asset Sale:</b> After 4 years, if the property appreciates in value (projected from &#8377;1.00 Cr to &#8377;1.48 Cr), the whole asset can be sold to a larger institutional fund, and the entire sale amount is distributed to all 10 owners.</li>
           </ul>
         </div>
 
@@ -2089,7 +2094,7 @@
       <!-- Footer Action -->
       <div class="mt-6 pt-5 border-t border-borderSubtle flex flex-col sm:flex-row items-center justify-between gap-3">
         <div class="text-[11px] text-stone text-center sm:text-left">
-          Have specific questions about the Silicon Nexus floor?
+          Have specific questions about the Indiranagar Retail Galleria?
         </div>
         <div class="flex items-center space-x-2 w-full sm:w-auto">
           <a href="https://wa.me/918746852366?text=Hello%20REM%20Residences,%20I%20have%20read%20the%20Commercial%20Co-Ownership%20Dossier%20and%20would%20like%20to%20discuss%20the%20details." 
@@ -2185,7 +2190,7 @@
         </div>
         <div class="p-3 bg-limestone border border-borderSubtle">
           <span class="text-stone text-[9px] uppercase tracking-wider block">Active Listings</span>
-          <span id="adminListingsCount" class="font-num text-lg font-bold text-obsidian block mt-0.5">13</span>
+          <span id="adminListingsCount" class="font-num text-lg font-bold text-obsidian block mt-0.5">12</span>
         </div>
         <div class="p-3 bg-limestone border border-borderSubtle">
           <span class="text-stone text-[9px] uppercase tracking-wider block">Site Visits Booked</span>
@@ -3185,15 +3190,15 @@ Generated: ${new Date().toLocaleString()}
       [1, 2, 3].forEach(num => {
         const btn = document.getElementById('shareBtn' + num);
         if (num === k) {
-          btn.className = 'share-btn active py-3 border border-gold bg-gold text-obsidian text-center font-bold text-xs uppercase tracking-wider transition-all';
+          btn.className = 'share-btn active py-3 border border-gold bg-gold text-obsidian text-center font-bold text-xs uppercase tracking-wider transition-all rounded-lg';
         } else {
-          btn.className = 'share-btn py-3 border border-charcoal bg-charcoal/40 text-stoneLight hover:border-gold hover:text-white text-center font-bold text-xs uppercase tracking-wider transition-all';
+          btn.className = 'share-btn py-3 border border-charcoal bg-charcoal/40 text-stoneLight hover:border-gold hover:text-white text-center font-bold text-xs uppercase tracking-wider transition-all rounded-lg';
         }
       });
 
       const equity = (k / 10) * 100;
-      const monthly = k * 8000;
-      const exit = k * 1450000;
+      const monthly = k * 8500;
+      const exit = k * 1480000;
 
       document.getElementById('calcEquityStake').innerText = equity.toFixed(1) + '%';
       document.getElementById('calcMonthlyPayout').innerText = '\u20B9' + monthly.toLocaleString('en-IN') + ' / mo';
@@ -3209,7 +3214,7 @@ Generated: ${new Date().toLocaleString()}
     }
 
     function openFractionalInquiryModal() {
-      openInvestModal('rem-prop-invest-01');
+      openInvestModal('rem-prop-invest-02');
     }
 
     function openInvestModal(propId) {
@@ -3224,7 +3229,7 @@ Generated: ${new Date().toLocaleString()}
     function updateInvestCalculation() {
       const shares = currentFractionalShares || 1;
       const amount = shares * 1000000;
-      const monthly = shares * 8000;
+      const monthly = shares * 8500;
       const amountEl = document.getElementById('investAmountText');
       const monthlyEl = document.getElementById('investMonthlyText');
       if (amountEl) amountEl.innerText = `${formatINR(amount)} (${shares} Unit${shares > 1 ? 's' : ''} / ${shares * 10}% Equity)`;
@@ -3242,14 +3247,14 @@ Generated: ${new Date().toLocaleString()}
         type: 'SPV Commercial Placement Inquiry',
         clientName: name,
         phone: phone,
-        details: `Requested Information Memorandum for ${shares} Unit(s) (\u20B9${(amount / 100000).toFixed(0)}L) in Silicon Nexus Floor 4 SPV`,
+        details: `Requested Information Memorandum for ${shares} Unit(s) (\u20B9${(amount / 100000).toFixed(0)}L) in Indiranagar Retail Galleria SPV`,
         timestamp: new Date().toLocaleString(),
       };
       adminLeads.unshift(lead);
       localStorage.setItem('rem_admin_leads', JSON.stringify(adminLeads));
       sendEmailNotification(lead);
 
-      alert(`Thank you ${name}. Your request for the Silicon Nexus Information Memorandum has been dispatched directly to our developer advisory desk. Our investment principal will contact you at ${phone}.`);
+      alert(`Thank you ${name}. Your request for the Indiranagar Retail Galleria Information Memorandum has been dispatched directly to our developer advisory desk. Our investment principal will contact you at ${phone}.`);
       closeInvestModal();
     }
 
@@ -3277,7 +3282,7 @@ Generated: ${new Date().toLocaleString()}
         list.innerHTML = `
           <div class="text-center py-10 bg-limestone border border-borderSubtle p-6">
             <div class="font-serif text-sm font-bold text-obsidian">No active syndicate investments yet</div>
-            <p class="text-xs text-stone mt-1">Explore our Commercial Syndicate section to co-own pre-leased IT floors starting at &#8377;10L per share.</p>
+            <p class="text-xs text-stone mt-1">Explore our Commercial Syndicate section to co-own pre-leased commercial assets starting at &#8377;10L per share.</p>
             <button onclick="closePortfolioModal(); document.getElementById('fractional').scrollIntoView({behavior:'smooth'});" class="btn-era mt-4 px-4 py-2 text-xs font-bold uppercase tracking-wider border border-obsidian text-obsidian">
               View Syndicate Deals
             </button>
