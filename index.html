@@ -1185,13 +1185,13 @@
       <div class="max-w-3xl mb-12">
         <div class="inline-flex items-center space-x-2 text-[10px] uppercase tracking-[0.25em] text-gold font-bold mb-3">
           <span class="w-1.5 h-1.5 rounded-full bg-gold"></span>
-          <span>Institutional Asset Syndication &bull; SEBI SM-REIT / SPV Structure</span>
+          <span>Commercial Co-Ownership &bull; 10 Equal Shares</span>
         </div>
         <h2 class="font-serif text-3xl sm:text-5xl font-bold tracking-tight text-white leading-tight">
-          Commercial Micro-Equity Syndicate.
+          Commercial Property Syndicate.
         </h2>
         <p class="text-xs sm:text-sm text-stoneLight mt-3 leading-relaxed">
-          Direct co-ownership in pre-leased Grade-A commercial real estate housed under a dedicated, debt-free Special Purpose Vehicle (SPV). Allocations are structured as private institutional placements with rental yields collected and distributed via scheduled commercial bank escrow.
+          Own a fractional share in a high-grade office space on Outer Ring Road, pre-leased to top multinational companies. Earn a steady monthly rental income credited directly to your bank account, along with long-term capital growth.
         </p>
       </div>
 
@@ -1258,70 +1258,70 @@
         <div class="lg:col-span-7 space-y-6">
           <div>
             <div class="flex items-center space-x-2">
-              <span class="text-gold text-[10px] uppercase tracking-widest font-bold">Outer Ring Road Corridor (Bellandur)</span>
+              <span class="text-gold text-[10px] uppercase tracking-widest font-bold">Outer Ring Road (Bellandur)</span>
               <span class="text-stone text-[10px]">&bull;</span>
-              <span class="text-stoneLight text-[10px] uppercase tracking-wider">Asset Valuation: &#8377;1.00 Cr</span>
+              <span class="text-stoneLight text-[10px] uppercase tracking-wider">Asset Valuation: &#8377;1.00 Crore</span>
             </div>
             <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white mt-1">
               REM Silicon Nexus Tech Hub (Floor 4)
             </h3>
             <p class="text-xs text-stoneLight mt-2 leading-relaxed">
-              1,350 sq.ft Grade-A commercial workspace partitioned into ten standardized 10% co-ownership units. Each allocation confers direct proportional equity in the registered SPV and contractual claim on net monthly corporate rent receipts.
+              1,350 sq.ft commercial office floor divided into 10 equal ownership shares. Each share gives you 10% legal ownership of the property and 10% of the monthly rent paid by the corporate tenant.
             </p>
           </div>
 
           <!-- Share Count Selector & Simulation Label -->
           <div class="bg-obsidian/40 p-4 border border-charcoal/70 rounded-xl space-y-3">
             <div class="flex items-center justify-between">
-              <label class="block text-[10px] uppercase tracking-widest font-bold text-stoneLight">Illustrative Allocation Calculator:</label>
-              <span class="text-[9px] uppercase tracking-wider text-gold bg-gold/10 px-2 py-0.5 rounded border border-gold/20">Mathematical Model</span>
+              <label class="block text-[10px] uppercase tracking-widest font-bold text-stoneLight">Calculate Returns by Shares:</label>
+              <span class="text-[9px] uppercase tracking-wider text-gold bg-gold/10 px-2 py-0.5 rounded border border-gold/20">Returns Calculator</span>
             </div>
             
             <div class="grid grid-cols-3 gap-3">
               <button id="shareBtn1" onclick="setFractionalShares(1)" class="share-btn active py-3 border border-gold bg-gold text-obsidian text-center font-bold text-xs uppercase tracking-wider transition-all rounded-lg">
-                1 Unit (&#8377;10L)
+                1 Share (&#8377;10L)
               </button>
               <button id="shareBtn2" onclick="setFractionalShares(2)" class="share-btn py-3 border border-charcoal bg-charcoal/40 text-stoneLight hover:border-gold hover:text-white text-center font-bold text-xs uppercase tracking-wider transition-all rounded-lg">
-                2 Units (&#8377;20L)
+                2 Shares (&#8377;20L)
               </button>
               <button id="shareBtn3" onclick="setFractionalShares(3)" class="share-btn py-3 border border-charcoal bg-charcoal/40 text-stoneLight hover:border-gold hover:text-white text-center font-bold text-xs uppercase tracking-wider transition-all rounded-lg">
-                3 Units (&#8377;30L)
+                3 Shares (&#8377;30L)
               </button>
             </div>
 
             <!-- Dynamic Payouts Metric Grid -->
             <div class="grid grid-cols-3 gap-3 p-3.5 bg-black/40 border border-charcoal text-center rounded-lg mt-2">
               <div>
-                <span class="text-[9px] uppercase tracking-wider text-stoneLight block">Equity Holding</span>
+                <span class="text-[9px] uppercase tracking-wider text-stoneLight block">Ownership Share</span>
                 <span id="calcEquityStake" class="font-serif text-lg sm:text-xl font-bold text-white block mt-1">10.0%</span>
-                <span class="text-[9px] text-stoneLight">In Floor 4 SPV</span>
+                <span class="text-[9px] text-stoneLight">Of Floor 4 Property</span>
               </div>
               <div>
-                <span class="text-[9px] uppercase tracking-wider text-stoneLight block">Est. Monthly Inflow</span>
+                <span class="text-[9px] uppercase tracking-wider text-stoneLight block">Monthly Rent Payout</span>
                 <span id="calcMonthlyPayout" class="font-serif text-lg sm:text-xl font-bold text-emerald-400 block mt-1">&#8377;8,000 / mo</span>
-                <span class="text-[9px] text-stoneLight">Distributed via Escrow</span>
+                <span class="text-[9px] text-stoneLight">Credited on the 5th</span>
               </div>
               <div>
-                <span class="text-[9px] uppercase tracking-wider text-stoneLight block">4-Yr Revaluation</span>
+                <span class="text-[9px] uppercase tracking-wider text-stoneLight block">4-Year Exit Value</span>
                 <span id="calcExitPayout" class="font-serif text-lg sm:text-xl font-bold text-gold block mt-1">&#8377;14,50,000</span>
-                <span class="text-[9px] text-stoneLight">At 10% Ann. Capital Growth</span>
+                <span class="text-[9px] text-stoneLight">Expected Sale Value</span>
               </div>
             </div>
           </div>
 
           <!-- Note on Compliance & Process -->
           <p class="text-[11px] text-stoneLight/80 italic leading-snug">
-            * Note: Commercial allocations cannot be transacted online. Subscriptions require bilateral execution of the Special Purpose Vehicle (SPV) Partnership Deed, accredited investor KYC verification, and escrow account clearance at our corporate desk.
+            * Note: Because property purchases in India require legal agreement signing, identity verification (KYC), and registration, shares cannot be purchased directly on a website. Please connect with the owner to inspect documents and discuss terms.
           </p>
 
           <!-- Action Buttons: Institutional Inquiry -->
           <div class="flex flex-col sm:flex-row items-center gap-3 pt-1">
-            <button onclick="openInvestModal('rem-prop-invest-01')" class="btn-era-gold w-full sm:w-auto px-7 py-3.5 bg-gold text-obsidian text-xs font-bold uppercase tracking-wider border border-gold text-center rounded-lg shadow-sm">
-              Request SPV Information Memorandum
+            <button onclick="openPropertyModal('rem-prop-invest-01')" class="btn-era-gold w-full sm:w-auto px-7 py-3.5 bg-gold text-obsidian text-xs font-bold uppercase tracking-wider border border-gold text-center rounded-lg shadow-sm">
+              View Complete Property Dossier
             </button>
-            <a href="https://wa.me/918746852366?text=Hello%20REM%20Residences,%20I%20am%20inquiring%20regarding%20the%20Silicon%20Nexus%20Floor%204%20Commercial%20Syndicate%20Information%20Memorandum%20and%20lease%20agreements." target="_blank" class="w-full sm:w-auto px-6 py-3.5 border border-charcoal text-white hover:border-gold hover:text-gold text-xs font-bold uppercase tracking-wider text-center transition-colors rounded-lg flex items-center justify-center space-x-2">
-              <span>Direct WhatsApp Desk</span>
-            </a>
+            <button onclick="openInvestModal('rem-prop-invest-01')" class="w-full sm:w-auto px-6 py-3.5 border border-charcoal text-white hover:border-gold hover:text-gold text-xs font-bold uppercase tracking-wider text-center transition-colors rounded-lg flex items-center justify-center space-x-2">
+              <span>Contact Owner / Advisory Desk</span>
+            </button>
           </div>
 
         </div>
@@ -1965,70 +1965,34 @@
 
   <!-- ==================== FRACTIONAL INVEST / SPV INQUIRY MODAL ==================== -->
   <div id="investModal" onclick="if (event.target === this) closeInvestModal()" class="fixed inset-0 z-50 modal-backdrop hidden overflow-y-auto flex items-center justify-center p-4">
-    <div class="relative bg-white border border-borderSubtle rounded-2xl max-w-lg w-full p-6 sm:p-8 shadow-2xl">
+    <div class="relative bg-white border border-borderSubtle rounded-2xl max-w-sm w-full p-6 sm:p-8 shadow-2xl text-center">
       <button onclick="closeInvestModal()" class="absolute top-4 right-4 text-stone hover:text-obsidian text-lg font-bold" aria-label="Close dialog">&times;</button>
       
-      <div class="text-[10px] uppercase tracking-widest text-gold font-bold mb-1">Institutional Private Placement</div>
-      <h3 class="font-serif text-xl sm:text-2xl font-bold text-obsidian">SPV Information Memorandum</h3>
-      <p class="text-xs text-stone mt-1">REM Silicon Nexus Commercial Tech Hub &bull; Floor 4 Debt-Free SPV</p>
-
-      <!-- Institutional Notice Box -->
-      <div class="mt-4 p-3.5 bg-limestone border border-borderSubtle rounded-xl text-[11px] text-stone leading-relaxed space-y-1.5">
-        <div class="flex items-center space-x-2 text-obsidian font-bold">
-          <svg class="w-4 h-4 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
-          <span>Private Placement &amp; Bilateral Legal Protocol</span>
-        </div>
-        <p>
-          In accordance with statutory commercial property guidelines, unit allocations require accredited investor verification, physical execution of the SPV Partnership Deed, and banking escrow clearance. Direct payments cannot be processed via web interface.
-        </p>
-      </div>
-
-      <!-- Selected Model Summary -->
-      <div class="mt-4 p-3.5 bg-canvas border border-stone-200 rounded-xl space-y-2 text-xs">
-        <div class="flex justify-between items-center text-stone">
-          <span>Inquired Unit Allocation:</span>
-          <span id="investAmountText" class="font-bold text-obsidian">&#8377;10,00,000 (1 Unit / 10% Equity)</span>
-        </div>
-        <div class="flex justify-between items-center text-stone">
-          <span>Contractual Monthly Yield:</span>
-          <span id="investMonthlyText" class="font-bold text-emerald-700">&#8377;8,000 / month</span>
-        </div>
-        <div class="flex justify-between items-center text-stone text-[11px]">
-          <span>Anchor Tenant:</span>
-          <span class="font-medium text-obsidian">Deloitte Digital &bull; AWS Innovation Hub</span>
-        </div>
-      </div>
+      <div class="w-12 h-12 rounded-full border border-gold bg-limestone text-gold flex items-center justify-center mx-auto mb-4 font-serif text-lg font-bold">R</div>
+      
+      <div class="text-[10px] uppercase tracking-widest text-gold font-bold mb-1">Commercial Co-Ownership Desk</div>
+      <h3 class="font-serif text-xl font-bold text-obsidian">Speak with the Owner</h3>
+      <p class="text-xs text-stone mt-2 leading-relaxed">
+        Connect directly with our corporate team to discuss unit shares, lease agreements, and payment terms. Zero broker commissions.
+      </p>
 
       <!-- Direct Contact Options -->
-      <div class="mt-5 space-y-2.5">
-        <a href="https://wa.me/918746852366?text=Hello%20REM%20Residences,%20I%20am%20requesting%20the%20Information%20Memorandum,%20Title%20Deed%20Audit,%20and%20SPV%20Partnership%20Agreement%20for%20Silicon%20Nexus%20Floor%204." 
+      <div class="mt-6 space-y-3">
+        <a href="https://wa.me/918746852366?text=Hello%20REM%20Residences,%20I%20am%20interested%20in%20the%20commercial%20co-ownership%20shares%20for%20Silicon%20Nexus%20Floor%204.%20Could%20we%20discuss%20the%20details?" 
            target="_blank" class="w-full py-3 bg-emerald-700 text-white text-xs font-bold uppercase tracking-wider flex items-center justify-center space-x-2 hover:bg-emerald-800 transition-colors rounded-lg shadow-sm">
-          <span>Connect with Advisory Desk on WhatsApp</span>
+          <span>Chat on WhatsApp</span>
         </a>
         <a href="tel:+918746852366" class="w-full py-3 border border-obsidian text-obsidian text-xs font-bold uppercase tracking-wider flex items-center justify-center space-x-2 hover:bg-obsidian hover:text-white transition-colors rounded-lg">
-          <span>Call Principal Desk (+91 87468 52366)</span>
+          <span>Call +91 87468 52366</span>
         </a>
       </div>
 
-      <!-- Formal Request Callback Form -->
-      <form id="investForm" onsubmit="handleInvestSubmit(event)" class="mt-5 pt-4 border-t border-borderSubtle space-y-3 text-xs">
-        <div class="text-[10px] uppercase tracking-wider font-bold text-stone">Or Request Confidential Callback &amp; Legal Pack:</div>
-        
-        <div class="grid grid-cols-2 gap-3">
-          <div>
-            <label class="block text-[10px] font-semibold text-stone mb-1">Investor / Entity Name</label>
-            <input type="text" id="investorName" required placeholder="e.g. Ritesh Sharma" class="w-full p-2.5 bg-white border border-stone-200 text-obsidian rounded-lg shadow-2xs focus:outline-none focus:border-stone-400 font-medium">
-          </div>
-          <div>
-            <label class="block text-[10px] font-semibold text-stone mb-1">Phone Number</label>
-            <input type="tel" id="investorPhone" required placeholder="+91 98450 12345" class="w-full p-2.5 bg-white border border-stone-200 text-obsidian rounded-lg shadow-2xs focus:outline-none focus:border-stone-400 font-medium">
-          </div>
-        </div>
-
-        <button type="submit" class="w-full py-2.5 bg-obsidian text-white font-bold uppercase tracking-wider text-xs border border-obsidian text-center rounded-lg hover:bg-black transition-colors">
-          Submit Confidential Inquiry
+      <!-- Quick Option to open full dossier -->
+      <div class="mt-5 pt-4 border-t border-borderSubtle">
+        <button onclick="closeInvestModal(); openPropertyModal('rem-prop-invest-01');" class="text-xs font-medium text-stone hover:text-obsidian transition-colors underline">
+          View full property photos and legal documents &rarr;
         </button>
-      </form>
+      </div>
     </div>
   </div>
 

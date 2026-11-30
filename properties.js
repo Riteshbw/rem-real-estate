@@ -48,13 +48,13 @@ window.PROPERTIES = [
       appreciationPotential: 96,
       reraId: 'PRM/KA/RERA/COMM/2024/009121',
       pros: [
-        '10-person fractional ownership: exactly 10 equal shares of ₹10 Lakhs each',
-        '9-year corporate lease with Fortune 500 tech tenant with zero rent default risk',
+        '10-person co-ownership: exactly 10 equal shares of ₹10 Lakhs each',
+        'Pre-leased to Fortune 500 tech tenant with steady rental track record',
         'Direct monthly rental payout credited to your bank account on the 5th of every month',
-        'Clear title deed registered under a dedicated SPV with full RERA compliance'
+        'Clear title deed and RERA compliance with all legal documents available for inspection'
       ],
       cons: [
-        'Only 3 of 10 shares remaining for co-investment allotment'
+        'Only 3 of 10 shares remaining for co-investment'
       ]
     },
     investment: {
