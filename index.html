@@ -1314,10 +1314,10 @@
             * Note: Because property purchases in India require legal agreement signing, identity verification (KYC), and registration, shares cannot be purchased directly on a website. Please connect with the owner to inspect documents and discuss terms.
           </p>
 
-          <!-- Action Buttons: Institutional Inquiry -->
+          <!-- Action Buttons: Concept Dossier & Contact -->
           <div class="flex flex-col sm:flex-row items-center gap-3 pt-1">
-            <button onclick="openPropertyModal('rem-prop-invest-01')" class="btn-era-gold w-full sm:w-auto px-7 py-3.5 bg-gold text-obsidian text-xs font-bold uppercase tracking-wider border border-gold text-center rounded-lg shadow-sm">
-              View Complete Property Dossier
+            <button onclick="openSyndicateDossierModal()" class="btn-era-gold w-full sm:w-auto px-7 py-3.5 bg-gold text-obsidian text-xs font-bold uppercase tracking-wider border border-gold text-center rounded-lg shadow-sm">
+              Read How Co-Ownership Works
             </button>
             <button onclick="openInvestModal('rem-prop-invest-01')" class="w-full sm:w-auto px-6 py-3.5 border border-charcoal text-white hover:border-gold hover:text-gold text-xs font-bold uppercase tracking-wider text-center transition-colors rounded-lg flex items-center justify-center space-x-2">
               <span>Contact Owner / Advisory Desk</span>
@@ -1987,12 +1987,127 @@
         </a>
       </div>
 
-      <!-- Quick Option to open full dossier -->
+      <!-- Quick Option to open syndicate concept dossier -->
       <div class="mt-5 pt-4 border-t border-borderSubtle">
-        <button onclick="closeInvestModal(); openPropertyModal('rem-prop-invest-01');" class="text-xs font-medium text-stone hover:text-obsidian transition-colors underline">
-          View full property photos and legal documents &rarr;
+        <button onclick="closeInvestModal(); openSyndicateDossierModal();" class="text-xs font-medium text-stone hover:text-obsidian transition-colors underline">
+          Read full co-ownership guide &amp; terms &rarr;
         </button>
       </div>
+    </div>
+  </div>
+
+  <!-- ==================== SYNDICATE CONCEPT DOSSIER MODAL ==================== -->
+  <div id="syndicateDossierModal" onclick="if (event.target === this) closeSyndicateDossierModal()" class="fixed inset-0 z-50 modal-backdrop hidden overflow-y-auto flex items-center justify-center p-4 sm:p-6">
+    <div class="relative bg-white border border-borderSubtle rounded-2xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl max-h-[90vh] overflow-y-auto">
+      <button onclick="closeSyndicateDossierModal()" class="absolute top-4 right-4 text-stone hover:text-obsidian text-lg font-bold" aria-label="Close dialog">&times;</button>
+      
+      <!-- Modal Header -->
+      <div class="border-b border-borderSubtle pb-4 mb-6">
+        <div class="flex items-center space-x-2 text-[10px] uppercase tracking-wider text-gold font-bold">
+          <span>Concept Dossier</span>
+          <span>&bull;</span>
+          <span class="text-emerald-700">How Commercial Co-Ownership Works</span>
+        </div>
+        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-obsidian mt-1">
+          Co-Owning Commercial Property in Bengaluru
+        </h3>
+        <p class="text-xs text-stone mt-1.5 leading-relaxed">
+          A clear, practical guide explaining how 10 individuals collectively own high-value office space, collect rent, and legally protect their investment.
+        </p>
+      </div>
+
+      <!-- Dossier Content Blocks -->
+      <div class="space-y-6 text-xs text-charcoal/90 leading-relaxed">
+        
+        <!-- Step 1: The Basic Concept -->
+        <div class="p-4 bg-limestone/70 border border-borderSubtle/80 rounded-xl space-y-2">
+          <div class="flex items-center space-x-2 text-obsidian font-bold text-sm font-serif">
+            <span class="w-6 h-6 rounded-full bg-gold/20 text-gold flex items-center justify-center text-xs">1</span>
+            <span>What Is It in Simple Words?</span>
+          </div>
+          <p>
+            High-grade IT office spaces in tech corridors like Outer Ring Road generate reliable rent (around 8% to 10% per year) from multinational corporate tenants. However, buying an entire commercial floor costs &#8377;1 Crore to &#8377;20+ Crores, which individual buyers usually cannot afford alone.
+          </p>
+          <p>
+            In this model, a &#8377;1 Crore office floor is divided into <b>10 equal legal shares of &#8377;10 Lakhs each</b>. 10 co-owners purchase 1 share each and share both the ownership and the monthly rental income proportionally.
+          </p>
+        </div>
+
+        <!-- Step 2: How Ownership & Registration Work -->
+        <div class="p-4 bg-white border border-stone-200 rounded-xl space-y-2">
+          <div class="flex items-center space-x-2 text-obsidian font-bold text-sm font-serif">
+            <span class="w-6 h-6 rounded-full bg-obsidian text-white flex items-center justify-center text-xs">2</span>
+            <span>How Is Your Legal Ownership Protected?</span>
+          </div>
+          <p>
+            The commercial property is placed inside a dedicated, debt-free company entity known as an <b>SPV (Special Purpose Vehicle) / LLP</b>. 
+          </p>
+          <ul class="space-y-1.5 pl-3 list-disc text-stone">
+            <li>When you buy 1 share (&#8377;10 Lakhs), you receive official legal ownership of 10% of this entity.</li>
+            <li>Your name is officially registered in the partnership deed and filed with company authorities.</li>
+            <li>The property has zero loans or bank mortgages against it, ensuring no risk of bank seizure.</li>
+          </ul>
+        </div>
+
+        <!-- Step 3: Monthly Rental Income -->
+        <div class="p-4 bg-white border border-stone-200 rounded-xl space-y-2">
+          <div class="flex items-center space-x-2 text-obsidian font-bold text-sm font-serif">
+            <span class="w-6 h-6 rounded-full bg-emerald-700 text-white flex items-center justify-center text-xs">3</span>
+            <span>How Do You Receive Rent Every Month?</span>
+          </div>
+          <p>
+            The corporate tenant (e.g., Deloitte / AWS tech workspace) signs a multi-year corporate lease agreement (typically 9 years with a rent increase every 3 years).
+          </p>
+          <ul class="space-y-1.5 pl-3 list-disc text-stone">
+            <li>The tenant pays the total rent into a dedicated bank escrow account every month.</li>
+            <li>Your 10% share (&#8377;8,000 per month for a &#8377;10L unit) is transferred straight to your bank account on the 5th of every month.</li>
+            <li>Property taxes, basic maintenance, and management are handled centrally, so co-owners don't have to chase tenants.</li>
+          </ul>
+        </div>
+
+        <!-- Step 4: Selling or Exiting -->
+        <div class="p-4 bg-white border border-stone-200 rounded-xl space-y-2">
+          <div class="flex items-center space-x-2 text-obsidian font-bold text-sm font-serif">
+            <span class="w-6 h-6 rounded-full bg-gold text-obsidian flex items-center justify-center text-xs">4</span>
+            <span>How Do You Exit or Sell Your Share?</span>
+          </div>
+          <p>
+            Co-ownership is designed as a medium-term investment (typically 3 to 5 years). You have two clear ways to exit:
+          </p>
+          <ul class="space-y-1.5 pl-3 list-disc text-stone">
+            <li><b>Individual Sale:</b> You can sell your 1 share to any other interested buyer or give existing co-owners the first right to buy your share.</li>
+            <li><b>Collective Asset Sale:</b> After 4 years, if the property appreciates in value (projected from &#8377;1.00 Cr to &#8377;1.45 Cr), the whole asset can be sold to a larger institutional fund, and the entire sale amount is distributed to all 10 owners.</li>
+          </ul>
+        </div>
+
+        <!-- Step 5: Terms & Conditions -->
+        <div class="p-4 bg-limestone/50 border border-borderSubtle rounded-xl space-y-2">
+          <div class="text-[10px] uppercase tracking-wider font-bold text-stone">Important Terms &amp; Conditions</div>
+          <ul class="space-y-1.5 text-[11px] text-stone leading-relaxed">
+            <li>&bull; <b>No Online Purchase:</b> Property rights cannot be transferred by clicking a button online. Indian property law mandates KYC verification and physical signing of legal partnership agreements.</li>
+            <li>&bull; <b>Commercial Risks:</b> While corporate tenants are under long-term leases, rental income depends on tenant occupancy. If a tenant vacates after their lock-in period, there may be a temporary vacancy until a new tenant is placed.</li>
+            <li>&bull; <b>Direct Inspection:</b> Buyers are encouraged to visit the property in person and inspect the original title deeds, BBMP A-Khata, and RERA approvals before committing.</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Footer Action -->
+      <div class="mt-6 pt-5 border-t border-borderSubtle flex flex-col sm:flex-row items-center justify-between gap-3">
+        <div class="text-[11px] text-stone text-center sm:text-left">
+          Have specific questions about the Silicon Nexus floor?
+        </div>
+        <div class="flex items-center space-x-2 w-full sm:w-auto">
+          <a href="https://wa.me/918746852366?text=Hello%20REM%20Residences,%20I%20have%20read%20the%20Commercial%20Co-Ownership%20Dossier%20and%20would%20like%20to%20discuss%20the%20details." 
+             target="_blank" class="flex-1 sm:flex-none px-5 py-2.5 bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-xs uppercase tracking-wider rounded-lg transition-colors text-center">
+            Ask on WhatsApp
+          </a>
+          <button onclick="closeSyndicateDossierModal()" class="flex-1 sm:flex-none px-4 py-2.5 border border-stone-300 text-obsidian font-semibold text-xs rounded-lg hover:bg-stone-100 transition-colors">
+            Close
+          </button>
+        </div>
+      </div>
+
     </div>
   </div>
 
@@ -3091,6 +3206,14 @@ Generated: ${new Date().toLocaleString()}
       document.getElementById('calcExitPayout').innerText = '\u20B9' + exit.toLocaleString('en-IN');
     }
 
+    function openSyndicateDossierModal() {
+      document.getElementById('syndicateDossierModal').classList.remove('hidden');
+    }
+
+    function closeSyndicateDossierModal() {
+      document.getElementById('syndicateDossierModal').classList.add('hidden');
+    }
+
     function openFractionalInquiryModal() {
       openInvestModal('rem-prop-invest-01');
     }
@@ -3580,6 +3703,7 @@ Generated: ${new Date().toLocaleString()}
         closeAuthModal();
         closeConciergeModal();
         closeInvestModal();
+        closeSyndicateDossierModal();
         closePortfolioModal();
         closeSiteVisitModal();
         closeAdminAuthModal();
