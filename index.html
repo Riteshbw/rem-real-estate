@@ -170,17 +170,20 @@
       opacity: 1;
     }
 
-    /* Custom Scrollbar */
+    /* Custom Scrollbar - Apple style subtle overlay bar */
     ::-webkit-scrollbar {
-      width: 6px;
-      height: 6px;
+      width: 5px;
+      height: 5px;
     }
     ::-webkit-scrollbar-track {
-      background: #F3EFEA;
+      background: transparent;
     }
     ::-webkit-scrollbar-thumb {
-      background: #C5A069;
-      border-radius: 3px;
+      background: rgba(120, 113, 108, 0.28);
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: rgba(120, 113, 108, 0.55);
     }
 
         /* ========================================================
@@ -946,13 +949,9 @@
   <section id="collection" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
     
     <!-- Section Header -->
-    <div class="flex flex-col md:flex-row md:items-end justify-between border-b border-borderSubtle pb-8 mb-8 gap-4">
+    <div class="flex flex-col md:flex-row md:items-end justify-between border-b border-borderSubtle pb-6 mb-8 gap-4">
       <div>
-        <div class="text-[10px] uppercase tracking-[0.25em] text-gold font-bold mb-2">Curated Portfolio</div>
         <h2 class="font-serif text-3xl sm:text-4xl font-bold text-obsidian tracking-tight">The Architectural Collection</h2>
-        <p class="text-xs sm:text-sm text-stone mt-2 max-w-xl">
-          Verified dossiers featuring carpet area efficiency indices, direct developer connections, and transparent pricing.
-        </p>
       </div>
       <div class="flex items-center space-x-3 text-xs text-stone">
         <span id="matchCounter" class="font-semibold text-obsidian font-serif text-sm">Showing 13 verified assets</span>
@@ -1183,10 +1182,6 @@
       
       <!-- Section Tag & Title -->
       <div class="max-w-3xl mb-12">
-        <div class="inline-flex items-center space-x-2 text-[10px] uppercase tracking-[0.25em] text-gold font-bold mb-3">
-          <span class="w-1.5 h-1.5 rounded-full bg-gold"></span>
-          <span>Commercial Co-Ownership &bull; 10 Equal Shares</span>
-        </div>
         <h2 class="font-serif text-3xl sm:text-5xl font-bold tracking-tight text-white leading-tight">
           Commercial Property Syndicate.
         </h2>
@@ -1274,7 +1269,6 @@
           <div class="bg-obsidian/40 p-4 border border-charcoal/70 rounded-xl space-y-3">
             <div class="flex items-center justify-between">
               <label class="block text-[10px] uppercase tracking-widest font-bold text-stoneLight">Calculate Returns by Shares:</label>
-              <span class="text-[9px] uppercase tracking-wider text-gold bg-gold/10 px-2 py-0.5 rounded border border-gold/20">Returns Calculator</span>
             </div>
             
             <div class="grid grid-cols-3 gap-3">
@@ -1319,7 +1313,7 @@
             <button onclick="openSyndicateDossierModal()" class="btn-era-gold w-full sm:w-auto px-7 py-3.5 bg-gold text-obsidian text-xs font-bold uppercase tracking-wider border border-gold text-center rounded-lg shadow-sm">
               Read How Co-Ownership Works
             </button>
-            <button onclick="openInvestModal('rem-prop-invest-01')" class="w-full sm:w-auto px-6 py-3.5 border border-charcoal text-white hover:border-gold hover:text-gold text-xs font-bold uppercase tracking-wider text-center transition-colors rounded-lg flex items-center justify-center space-x-2">
+            <button onclick="openInvestModal('rem-prop-invest-01')" class="btn-era w-full sm:w-auto px-6 py-3.5 border border-white/20 bg-white/10 hover:bg-white text-white hover:text-obsidian text-xs font-bold uppercase tracking-wider text-center transition-all duration-300 rounded-lg shadow-sm flex items-center justify-center space-x-2">
               <span>Contact Owner / Advisory Desk</span>
             </button>
           </div>
@@ -2026,17 +2020,17 @@
             <span>What Is It in Simple Words?</span>
           </div>
           <p>
-            High-grade IT office spaces in tech corridors like Outer Ring Road generate reliable rent (around 8% to 10% per year) from multinational corporate tenants. However, buying an entire commercial floor costs &#8377;1 Crore to &#8377;20+ Crores, which individual buyers usually cannot afford alone.
+            Commercial real estate (such as pre-leased office floors, corporate workspaces, and retail storefronts) generates steady rental income &mdash; typically around 8% to 10% per year &mdash; from long-term corporate tenants. However, purchasing an entire commercial asset requires a large capital outlay (often &#8377;1 Crore to &#8377;20+ Crores), making it difficult for an individual buyer to acquire alone.
           </p>
           <p>
-            In this model, a &#8377;1 Crore office floor is divided into <b>10 equal legal shares of &#8377;10 Lakhs each</b>. 10 co-owners purchase 1 share each and share both the ownership and the monthly rental income proportionally.
+            Co-ownership solves this by dividing the asset into <b>10 equal legal shares</b> (e.g., &#8377;10 Lakhs each for a &#8377;1 Crore property). 10 co-owners purchase 1 share each, allowing everyone to hold fractional legal ownership and receive their proportional share of the monthly rental income.
           </p>
         </div>
 
         <!-- Step 2: How Ownership & Registration Work -->
         <div class="p-4 bg-white border border-stone-200 rounded-xl space-y-2">
           <div class="flex items-center space-x-2 text-obsidian font-bold text-sm font-serif">
-            <span class="w-6 h-6 rounded-full bg-obsidian text-white flex items-center justify-center text-xs">2</span>
+            <span class="w-6 h-6 rounded-full bg-black text-white flex items-center justify-center text-xs">2</span>
             <span>How Is Your Legal Ownership Protected?</span>
           </div>
           <p>
@@ -2052,7 +2046,7 @@
         <!-- Step 3: Monthly Rental Income -->
         <div class="p-4 bg-white border border-stone-200 rounded-xl space-y-2">
           <div class="flex items-center space-x-2 text-obsidian font-bold text-sm font-serif">
-            <span class="w-6 h-6 rounded-full bg-emerald-700 text-white flex items-center justify-center text-xs">3</span>
+            <span class="w-6 h-6 rounded-full bg-black text-white flex items-center justify-center text-xs">3</span>
             <span>How Do You Receive Rent Every Month?</span>
           </div>
           <p>
@@ -2068,7 +2062,7 @@
         <!-- Step 4: Selling or Exiting -->
         <div class="p-4 bg-white border border-stone-200 rounded-xl space-y-2">
           <div class="flex items-center space-x-2 text-obsidian font-bold text-sm font-serif">
-            <span class="w-6 h-6 rounded-full bg-gold text-obsidian flex items-center justify-center text-xs">4</span>
+            <span class="w-6 h-6 rounded-full bg-black text-white flex items-center justify-center text-xs">4</span>
             <span>How Do You Exit or Sell Your Share?</span>
           </div>
           <p>
